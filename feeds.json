@@ -28,7 +28,7 @@
       "id": "nfl",
       "title": "NFL",
       "feeds": [
-        {"name": "ESPN", "url": "https://www.espn.com/espn/rss/nfl/news"},
+        {"name": "ESPN", "url": "https://news.google.com/rss/search?q=NFL+site%3Aespn.com&hl=en-US&gl=US&ceid=US:en"},
         {"name": "CBS Sports", "url": "https://www.cbssports.com/rss/headlines/nfl/"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=NFL&hl=en-US&gl=US&ceid=US:en"}
       ]
@@ -125,7 +125,7 @@
       "id": "sports",
       "title": "Sports",
       "feeds": [
-        {"name": "ESPN", "url": "https://www.espn.com/espn/rss/news"},
+        {"name": "ESPN", "url": "https://news.google.com/rss/search?q=site%3Aespn.com&hl=en-US&gl=US&ceid=US:en"},
         {"name": "CBS Sports", "url": "https://www.cbssports.com/rss/headlines/"},
         {"name": "Google News", "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en"}
       ]
