@@ -115,6 +115,8 @@
       "title": "Aging & Caregiving",
       "per_feed": 12,
       "feeds": [
+        {"name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/mind_brain/dementia.xml"},
+        {"name": "KFF Health News", "url": "https://kffhealthnews.org/topics/aging/feed/"},
         {"name": "National Institute on Aging", "url": "https://news.google.com/rss/search?q=site%3Ania.nih.gov&hl=en-US&gl=US&ceid=US:en"},
         {"name": "Alzheimer's Association", "url": "https://news.google.com/rss/search?q=site%3Aalz.org&hl=en-US&gl=US&ceid=US:en"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=dementia+OR+Alzheimer%27s+when%3A14d&hl=en-US&gl=US&ceid=US:en"},
@@ -146,6 +148,7 @@
       "id": "food",
       "title": "Food",
       "feeds": [
+        {"name": "Eater", "url": "https://www.eater.com/rss/index.xml"},
         {"name": "NPR Food", "url": "https://feeds.npr.org/1053/rss.xml"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=food+OR+recipes+OR+restaurants&hl=en-US&gl=US&ceid=US:en"}
       ]
@@ -154,6 +157,8 @@
       "id": "travel",
       "title": "Travel",
       "feeds": [
+        {"name": "Travel + Leisure", "url": "https://www.travelandleisure.com/feeds/all"},
+        {"name": "The Points Guy", "url": "https://thepointsguy.com/feed/"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=travel+OR+airlines+OR+destinations&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
@@ -161,6 +166,7 @@
       "id": "style",
       "title": "Style",
       "feeds": [
+        {"name": "Fashionista", "url": "https://fashionista.com/.rss/excerpt/"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=fashion+OR+style+OR+home+design&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
@@ -168,6 +174,7 @@
       "id": "browns",
       "title": "Browns",
       "feeds": [
+        {"name": "Dawgs By Nature", "url": "https://www.dawgsbynature.com/rss/index.xml"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=Cleveland+Browns&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
@@ -175,6 +182,8 @@
       "id": "auto",
       "title": "Automotive",
       "feeds": [
+        {"name": "Car and Driver", "url": "https://www.caranddriver.com/rss/all.xml/"},
+        {"name": "CBT News", "url": "https://www.cbtnews.com/feed/"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=automotive+OR+car+dealerships+OR+new+cars&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
@@ -182,6 +191,7 @@
       "id": "ai",
       "title": "AI & Tech",
       "feeds": [
+        {"name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+AI+technology&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
@@ -189,6 +199,7 @@
       "id": "nikon",
       "title": "Nikon Z30",
       "feeds": [
+        {"name": "Nikon Rumors", "url": "https://nikonrumors.com/feed/"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=Nikon+Z30&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
@@ -196,6 +207,7 @@
       "id": "introverts",
       "title": "Introverts",
       "feeds": [
+        {"name": "Introvert, Dear", "url": "https://introvertdear.com/feed/"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=introvert+OR+introverts&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
@@ -203,6 +215,8 @@
       "id": "ebay",
       "title": "eBay",
       "feeds": [
+        {"name": "EcommerceBytes", "url": "https://www.ecommercebytes.com/feed/"},
+        {"name": "Value Added Resource", "url": "https://www.valueaddedresource.net/rss/"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=eBay+sellers+OR+eBay+news&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
@@ -210,6 +224,7 @@
       "id": "hosiery",
       "title": "Hosiery Trends",
       "feeds": [
+        {"name": "Modern Retail", "url": "https://www.modernretail.co/feed/"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=tights+OR+pantyhose+OR+hosiery+OR+%22sheer+stockings%22+when%3A30d&hl=en-US&gl=US&ceid=US:en"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=%22TikTok+Shop%22+when%3A14d&hl=en-US&gl=US&ceid=US:en"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=dropshipping+when%3A30d&hl=en-US&gl=US&ceid=US:en"}
@@ -228,11 +243,11 @@
       "id": "magazines",
       "title": "Magazines",
       "feeds": [
+        {"name": "Vox", "url": "https://www.vox.com/rss/index.xml"},
+        {"name": "Vice", "url": "https://www.vice.com/feed/"},
+        {"name": "Mashable", "url": "https://mashable.com/feeds/rss/all"},
+        {"name": "Newsweek", "url": "https://www.newsweek.com/rss"},
         {"name": "People", "url": "https://news.google.com/rss/search?q=site%3Apeople.com&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Newsweek", "url": "https://news.google.com/rss/search?q=site%3Anewsweek.com&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Vox", "url": "https://news.google.com/rss/search?q=site%3Avox.com&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Vice", "url": "https://news.google.com/rss/search?q=site%3Avice.com&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Mashable", "url": "https://news.google.com/rss/search?q=site%3Amashable.com&hl=en-US&gl=US&ceid=US:en"},
         {"name": "Sound & Vision", "url": "https://news.google.com/rss/search?q=site%3Asoundandvision.com&hl=en-US&gl=US&ceid=US:en"}
       ]
     }

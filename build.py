@@ -26,6 +26,9 @@ USER_AGENT = "Mozilla/5.0 (compatible; HeadlinesReader/1.0)"
 MAX_FEED_BYTES = 3_000_000
 FETCH_TIMEOUT = 15
 KEEP_OLD_SECONDS = 3 * 86400  # how long a failing feed keeps its last good stories
+REPORT_STALE_SECONDS = 6 * 3600  # a source counts as unavailable after this long
+GOOGLE_MIN_AGE = 100 * 60  # refresh each Google News search about every two hours
+GOOGLE_GAP = 3  # seconds between Google News requests
 
 
 # ---------------------------------------------------------------- parsing
@@ -166,27 +169,71 @@ def previous_cache():
         return {}
 
 
+def is_google(url):
+    return "news.google.com" in url
+
+
+def keep_old(old, url, error):
+    """Last good stories for a feed that was not refreshed this time."""
+    prev = old.get(url) or {"items": [], "ts": 0}
+    age = int(time.time()) - prev["ts"]
+    if age > KEEP_OLD_SECONDS:
+        prev = {"items": [], "ts": 0}
+    stale = not prev["items"] or age > REPORT_STALE_SECONDS
+    return {"items": prev["items"], "ts": prev["ts"], "error": error if stale else None}
+
+
+def fetch_one(url):
+    items = parse_feed(get(url, MAX_FEED_BYTES), is_google(url))
+    if not items:
+        raise ValueError("no stories in feed")
+    return {"items": items[:60], "ts": int(time.time()), "error": None}
+
+
+def fetch_direct(url, old):
+    error = ""
+    for attempt in range(2):
+        try:
+            return fetch_one(url)
+        except Exception as e:
+            error = str(e)[:120]
+            if attempt == 0:
+                time.sleep(2)
+    print(f"  not loaded {url}: {error}")
+    return keep_old(old, url, error)
+
+
+def fetch_google(urls, old):
+    """One request at a time, oldest first, stopping as soon as Google says to slow down."""
+    out, loaded, stop = {}, 0, ""
+    for url in sorted(urls, key=lambda u: (old.get(u) or {}).get("ts", 0)):
+        prev = old.get(url)
+        if prev and prev["items"] and time.time() - prev["ts"] < GOOGLE_MIN_AGE:
+            out[url] = {"items": prev["items"], "ts": prev["ts"], "error": None}
+            continue
+        if stop:
+            out[url] = keep_old(old, url, stop)
+            continue
+        try:
+            out[url] = fetch_one(url)
+            loaded += 1
+        except Exception as e:
+            out[url] = keep_old(old, url, str(e)[:120])
+            print(f"  not loaded {url}: {str(e)[:120]}")
+            if getattr(e, "code", 0) in (403, 429, 503):
+                stop = "waiting: Google asked for fewer requests"
+        time.sleep(GOOGLE_GAP)
+    print(f"Google News: {loaded} refreshed" + (f", then stopped ({stop})" if stop else ""))
+    return out
+
+
 def fetch_all(urls, old):
-    now = int(time.time())
-
-    def one(url):
-        error = ""
-        for attempt in range(2):
-            try:
-                items = parse_feed(get(url, MAX_FEED_BYTES), "news.google.com" in url)
-                if not items:
-                    raise ValueError("no stories in feed")
-                return url, {"items": items[:60], "ts": now, "error": None}
-            except Exception as e:
-                error = str(e)[:120]
-                time.sleep(2 * (1 - attempt))
-        prev = old.get(url) or {"items": [], "ts": 0}
-        if now - prev["ts"] > KEEP_OLD_SECONDS:
-            prev = {"items": [], "ts": 0}
-        return url, {"items": prev["items"], "ts": prev["ts"], "error": error}
-
+    urls = sorted(set(urls))
+    direct = [u for u in urls if not is_google(u)]
     with ThreadPoolExecutor(max_workers=6) as pool:
-        return dict(pool.map(one, sorted(set(urls))))
+        cache = dict(zip(direct, pool.map(lambda u: fetch_direct(u, old), direct)))
+    cache.update(fetch_google([u for u in urls if is_google(u)], old))
+    return cache
 
 
 def norm(title):
@@ -224,10 +271,10 @@ def main():
     cache = fetch_all([resolve(f, city) for s in sections for f in s["feeds"]], previous_cache())
 
     failed = {u: c["error"] for u, c in cache.items() if c["error"]}
-    print(f"{len(cache) - len(failed)} of {len(cache)} feeds loaded")
-    for u, e in sorted(failed.items()):
-        print(f"  FAILED {u}: {e}")
-    if len(failed) == len(cache):
+    print(f"{len(cache) - len(failed)} of {len(cache)} feeds have stories")
+    empty = [s["title"] for s in sections if not any(cache[resolve(f, city)]["items"] for f in s["feeds"])]
+    print("Empty tabs: " + (", ".join(empty) or "none"))
+    if not any(c["items"] for c in cache.values()):
         sys.exit("Every feed failed, so the published page is left as it was.")
 
     if OUT.exists():
