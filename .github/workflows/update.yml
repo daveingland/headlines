@@ -2,7 +2,7 @@ name: Update headlines
 
 on:
   schedule:
-    - cron: "11,41 * * * *"   # about every 30 minutes
+    - cron: "4,19,34,49 * * * *"   # asks every 15 minutes; GitHub often skips some
   push:
     branches: [main]
   workflow_dispatch:
