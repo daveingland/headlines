@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Headlines</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Headlines">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101319" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="bar-row">
+    <div class="brand">
+      <h1>Headlines</h1>
+      <p id="dateline"></p>
+    </div>
+    <div class="bar-actions">
+      <button id="search-toggle" type="button" aria-label="Search stories" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      </button>
+      <button id="refresh" type="button" aria-label="Refresh this section">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>
+      </button>
+      <button id="gear" type="button" aria-label="Settings">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+      </button>
+    </div>
+  </div>
+  <form id="search-form" class="searchbar" role="search" hidden>
+    <input id="q" type="search" placeholder="Search today's stories" autocomplete="off" autocapitalize="off" enterkeyhint="search" maxlength="100" aria-label="Search stories">
+  </form>
+  <nav id="tabs" class="tabs" aria-label="Sections"></nav>
+</header>
+
+<main id="feed" aria-live="polite"></main>
+<footer id="foot" class="foot"></footer>
+
+<dialog id="settings">
+  <form id="settings-form" method="dialog">
+    <h2>Settings</h2>
+    <p class="msg">Headlines update about every 30 minutes. Tabs and the local area are set in feeds.json on GitHub.</p>
+    <p id="settings-msg" class="msg" role="status"></p>
+    <div class="dialog-actions">
+      <button id="clear-read" type="button" class="ghost">Clear read history</button>
+      <button id="settings-close" type="button" class="ghost">Close</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

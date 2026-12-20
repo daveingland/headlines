@@ -1,0 +1,219 @@
+{
+  "default_city": "Sacramento",
+  "sections": [
+    {
+      "id": "today",
+      "title": "Today",
+      "per_feed": 6,
+      "limit": 40,
+      "feeds": [
+        {"name": "NPR", "url": "https://feeds.npr.org/1001/rss.xml"},
+        {"name": "BBC News", "url": "https://feeds.bbci.co.uk/news/rss.xml"},
+        {"name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/feeds/rss/headlines"},
+        {"name": "CBS News", "url": "https://www.cbsnews.com/latest/rss/main"},
+        {"name": "Google News", "url": "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "local",
+      "title": "Local",
+      "local": true,
+      "feeds": [
+        {"name": "Google News Local", "url": "https://news.google.com/rss/headlines/section/geo/{city}?hl=en-US&gl=US&ceid=US:en"},
+        {"name": "CBS Sacramento", "url": "https://www.cbsnews.com/sacramento/latest/rss/main"},
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=Sacramento&hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "nfl",
+      "title": "NFL",
+      "feeds": [
+        {"name": "ESPN", "url": "https://www.espn.com/espn/rss/nfl/news"},
+        {"name": "CBS Sports", "url": "https://www.cbssports.com/rss/headlines/nfl/"},
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=NFL&hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "politics",
+      "title": "Politics",
+      "feeds": [
+        {"name": "NPR Politics", "url": "https://feeds.npr.org/1014/rss.xml"},
+        {"name": "CBS Politics", "url": "https://www.cbsnews.com/latest/rss/politics"},
+        {"name": "PBS Politics", "url": "https://www.pbs.org/newshour/feeds/rss/politics"}
+      ]
+    },
+    {
+      "id": "us",
+      "title": "U.S.",
+      "feeds": [
+        {"name": "NPR National", "url": "https://feeds.npr.org/1003/rss.xml"},
+        {"name": "Google News", "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-US&gl=US&ceid=US:en"},
+        {"name": "CBS News", "url": "https://www.cbsnews.com/latest/rss/us"},
+        {"name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/feeds/rss/nation"},
+        {"name": "BBC US & Canada", "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"}
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "feeds": [
+        {"name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
+        {"name": "NPR World", "url": "https://feeds.npr.org/1004/rss.xml"},
+        {"name": "CBS World", "url": "https://www.cbsnews.com/latest/rss/world"},
+        {"name": "Google News", "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "feeds": [
+        {"name": "NPR Economy", "url": "https://feeds.npr.org/1017/rss.xml"},
+        {"name": "NPR Business", "url": "https://feeds.npr.org/1006/rss.xml"},
+        {"name": "CNBC Economy", "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html"},
+        {"name": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"},
+        {"name": "CBS MoneyWatch", "url": "https://www.cbsnews.com/latest/rss/moneywatch"},
+        {"name": "PBS Economy", "url": "https://www.pbs.org/newshour/feeds/rss/economy"},
+        {"name": "Google News", "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech",
+      "feeds": [
+        {"name": "NPR Technology", "url": "https://feeds.npr.org/1019/rss.xml"},
+        {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml"},
+        {"name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index"},
+        {"name": "BBC Technology", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"},
+        {"name": "CBS Technology", "url": "https://www.cbsnews.com/latest/rss/technology"},
+        {"name": "Google News", "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "science",
+      "title": "Science",
+      "feeds": [
+        {"name": "NPR Science", "url": "https://feeds.npr.org/1007/rss.xml"},
+        {"name": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"},
+        {"name": "CBS Science", "url": "https://www.cbsnews.com/latest/rss/science"},
+        {"name": "PBS Science", "url": "https://www.pbs.org/newshour/feeds/rss/science"},
+        {"name": "Google News", "url": "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health",
+      "feeds": [
+        {"name": "NPR Health", "url": "https://feeds.npr.org/1128/rss.xml"},
+        {"name": "BBC Health", "url": "https://feeds.bbci.co.uk/news/health/rss.xml"},
+        {"name": "CBS Health", "url": "https://www.cbsnews.com/latest/rss/health"},
+        {"name": "PBS Health", "url": "https://www.pbs.org/newshour/feeds/rss/health"},
+        {"name": "Google News", "url": "https://news.google.com/rss/headlines/section/topic/HEALTH?hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "entertainment",
+      "title": "Entertainment",
+      "feeds": [
+        {"name": "NPR Arts & Life", "url": "https://feeds.npr.org/1008/rss.xml"},
+        {"name": "BBC Entertainment", "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"},
+        {"name": "CBS Entertainment", "url": "https://www.cbsnews.com/latest/rss/entertainment"},
+        {"name": "Variety", "url": "https://variety.com/feed/"},
+        {"name": "Google News", "url": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports",
+      "feeds": [
+        {"name": "ESPN", "url": "https://www.espn.com/espn/rss/news"},
+        {"name": "CBS Sports", "url": "https://www.cbssports.com/rss/headlines/"},
+        {"name": "Google News", "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food",
+      "feeds": [
+        {"name": "NPR Food", "url": "https://feeds.npr.org/1053/rss.xml"},
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=food+OR+recipes+OR+restaurants&hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Travel",
+      "feeds": [
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=travel+OR+airlines+OR+destinations&hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "style",
+      "title": "Style",
+      "feeds": [
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=fashion+OR+style+OR+home+design&hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "browns",
+      "title": "Browns",
+      "feeds": [
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=Cleveland+Browns&hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "auto",
+      "title": "Automotive",
+      "feeds": [
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=automotive+OR+car+dealerships+OR+new+cars&hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Tech",
+      "feeds": [
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+AI+technology&hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "nikon",
+      "title": "Nikon Z30",
+      "feeds": [
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=Nikon+Z30&hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "introverts",
+      "title": "Introverts",
+      "feeds": [
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=introvert+OR+introverts&hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "ebay",
+      "title": "eBay",
+      "feeds": [
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=eBay+sellers+OR+eBay+news&hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "sportsmedia",
+      "title": "Sports Media",
+      "feeds": [
+        {"name": "Sports Illustrated", "url": "https://news.google.com/rss/search?q=site%3Asi.com&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Bleacher Report", "url": "https://news.google.com/rss/search?q=site%3Ableacherreport.com&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Athlon Sports", "url": "https://news.google.com/rss/search?q=site%3Aathlonsports.com&hl=en-US&gl=US&ceid=US:en"}
+      ]
+    },
+    {
+      "id": "magazines",
+      "title": "Magazines",
+      "feeds": [
+        {"name": "People", "url": "https://news.google.com/rss/search?q=site%3Apeople.com&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Newsweek", "url": "https://news.google.com/rss/search?q=site%3Anewsweek.com&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Vox", "url": "https://news.google.com/rss/search?q=site%3Avox.com&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Vice", "url": "https://news.google.com/rss/search?q=site%3Avice.com&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Mashable", "url": "https://news.google.com/rss/search?q=site%3Amashable.com&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Sound & Vision", "url": "https://news.google.com/rss/search?q=site%3Asoundandvision.com&hl=en-US&gl=US&ceid=US:en"}
+      ]
+    }
+  ]
+}
