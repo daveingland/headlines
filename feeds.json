@@ -157,7 +157,6 @@
       "id": "travel",
       "title": "Travel",
       "feeds": [
-        {"name": "Travel + Leisure", "url": "https://www.travelandleisure.com/feeds/all"},
         {"name": "The Points Guy", "url": "https://thepointsguy.com/feed/"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=travel+OR+airlines+OR+destinations&hl=en-US&gl=US&ceid=US:en"}
       ]
@@ -215,7 +214,6 @@
       "id": "ebay",
       "title": "eBay",
       "feeds": [
-        {"name": "EcommerceBytes", "url": "https://www.ecommercebytes.com/feed/"},
         {"name": "Value Added Resource", "url": "https://www.valueaddedresource.net/rss/"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=eBay+sellers+OR+eBay+news&hl=en-US&gl=US&ceid=US:en"}
       ]
@@ -244,8 +242,8 @@
       "title": "Magazines",
       "feeds": [
         {"name": "Vox", "url": "https://www.vox.com/rss/index.xml"},
-        {"name": "Vice", "url": "https://www.vice.com/feed/"},
-        {"name": "Mashable", "url": "https://mashable.com/feeds/rss/all"},
+        {"name": "Vice", "url": "https://news.google.com/rss/search?q=site%3Avice.com&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Mashable", "url": "https://news.google.com/rss/search?q=site%3Amashable.com&hl=en-US&gl=US&ceid=US:en"},
         {"name": "Newsweek", "url": "https://www.newsweek.com/rss"},
         {"name": "People", "url": "https://news.google.com/rss/search?q=site%3Apeople.com&hl=en-US&gl=US&ceid=US:en"},
         {"name": "Sound & Vision", "url": "https://news.google.com/rss/search?q=site%3Asoundandvision.com&hl=en-US&gl=US&ceid=US:en"}
