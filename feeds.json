@@ -171,8 +171,8 @@
       "id": "fashion",
       "title": "Fashion",
       "feeds": [
-        {"name": "Google News", "url": "https://news.google.com/rss/search?q=tights+OR+pantyhose+OR+hosiery+OR+%22sheer+stockings%22+when%3A30d&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Google News", "url": "https://news.google.com/rss/search?q=Wolford+OR+Calzedonia+OR+Sheertex+OR+Falke+OR+%22Commando+tights%22+when%3A30d&hl=en-US&gl=US&ceid=US:en"}
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=nylons+OR+tights+OR+pantyhose+OR+hosiery+OR+%22sheer+stockings%22+when%3A30d&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=Calzedonia+OR+Sheertex+OR+Falke+OR+%22Commando+tights%22+when%3A30d&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
     {
