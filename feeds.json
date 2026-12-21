@@ -25,7 +25,6 @@
         {"name": "KCRA 3", "url": "https://www.kcra.com/topstories-rss"},
         {"name": "ABC10", "url": "https://www.abc10.com/feeds/syndication/rss/news"},
         {"name": "FOX40", "url": "https://fox40.com/feed/"},
-        {"name": "Davis Vanguard", "url": "https://davisvanguard.org/feed/"},
         {"name": "CapRadio", "url": "https://news.google.com/rss/search?q=site%3Acapradio.org&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
@@ -184,7 +183,7 @@
         {"name": "Vox", "url": "https://www.vox.com/rss/index.xml"},
         {"name": "Vice", "url": "https://news.google.com/rss/search?q=site%3Avice.com&hl=en-US&gl=US&ceid=US:en"},
         {"name": "Mashable", "url": "https://news.google.com/rss/search?q=site%3Amashable.com&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Newsweek", "url": "https://www.newsweek.com/rss"},
+        {"name": "Newsweek", "url": "https://news.google.com/rss/search?q=site%3Anewsweek.com&hl=en-US&gl=US&ceid=US:en"},
         {"name": "People", "url": "https://news.google.com/rss/search?q=site%3Apeople.com&hl=en-US&gl=US&ceid=US:en"},
         {"name": "Sound & Vision", "url": "https://news.google.com/rss/search?q=site%3Asoundandvision.com&hl=en-US&gl=US&ceid=US:en"}
       ]
