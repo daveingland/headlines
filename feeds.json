@@ -223,9 +223,7 @@
       "title": "Hosiery Trends",
       "feeds": [
         {"name": "Modern Retail", "url": "https://www.modernretail.co/feed/"},
-        {"name": "Google News", "url": "https://news.google.com/rss/search?q=tights+OR+pantyhose+OR+hosiery+OR+%22sheer+stockings%22+when%3A30d&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Google News", "url": "https://news.google.com/rss/search?q=%22TikTok+Shop%22+when%3A14d&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Google News", "url": "https://news.google.com/rss/search?q=dropshipping+when%3A30d&hl=en-US&gl=US&ceid=US:en"}
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=tights+OR+pantyhose+OR+hosiery+OR+%22sheer+stockings%22+when%3A30d&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
     {
