@@ -21,7 +21,12 @@
       "feeds": [
         {"name": "Google News Local", "url": "https://news.google.com/rss/headlines/section/geo/{city}?hl=en-US&gl=US&ceid=US:en"},
         {"name": "CBS Sacramento", "url": "https://www.cbsnews.com/sacramento/latest/rss/main"},
-        {"name": "Google News", "url": "https://news.google.com/rss/search?q=Sacramento&hl=en-US&gl=US&ceid=US:en"}
+        {"name": "Google News", "url": "https://news.google.com/rss/search?q=Sacramento&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "KCRA 3", "url": "https://www.kcra.com/topstories-rss"},
+        {"name": "ABC10", "url": "https://www.abc10.com/feeds/syndication/rss/news"},
+        {"name": "FOX40", "url": "https://fox40.com/feed/"},
+        {"name": "Davis Vanguard", "url": "https://davisvanguard.org/feed/"},
+        {"name": "CapRadio", "url": "https://news.google.com/rss/search?q=site%3Acapradio.org&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
     {
@@ -39,7 +44,12 @@
       "feeds": [
         {"name": "NPR Politics", "url": "https://feeds.npr.org/1014/rss.xml"},
         {"name": "CBS Politics", "url": "https://www.cbsnews.com/latest/rss/politics"},
-        {"name": "PBS Politics", "url": "https://www.pbs.org/newshour/feeds/rss/politics"}
+        {"name": "PBS Politics", "url": "https://www.pbs.org/newshour/feeds/rss/politics"},
+        {"name": "AP News", "url": "https://news.google.com/rss/search?q=politics+site%3Aapnews.com&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "The Hill", "url": "https://thehill.com/homenews/feed/"},
+        {"name": "Politico", "url": "https://rss.politico.com/politics-news.xml"},
+        {"name": "NBC News Politics", "url": "https://feeds.nbcnews.com/nbcnews/public/politics"},
+        {"name": "Fox News Politics", "url": "https://moxie.foxnews.com/google-publisher/politics.xml"}
       ]
     },
     {
@@ -89,28 +99,6 @@
       ]
     },
     {
-      "id": "science",
-      "title": "Science",
-      "feeds": [
-        {"name": "NPR Science", "url": "https://feeds.npr.org/1007/rss.xml"},
-        {"name": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"},
-        {"name": "CBS Science", "url": "https://www.cbsnews.com/latest/rss/science"},
-        {"name": "PBS Science", "url": "https://www.pbs.org/newshour/feeds/rss/science"},
-        {"name": "Google News", "url": "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US:en"}
-      ]
-    },
-    {
-      "id": "health",
-      "title": "Health",
-      "feeds": [
-        {"name": "NPR Health", "url": "https://feeds.npr.org/1128/rss.xml"},
-        {"name": "BBC Health", "url": "https://feeds.bbci.co.uk/news/health/rss.xml"},
-        {"name": "CBS Health", "url": "https://www.cbsnews.com/latest/rss/health"},
-        {"name": "PBS Health", "url": "https://www.pbs.org/newshour/feeds/rss/health"},
-        {"name": "Google News", "url": "https://news.google.com/rss/headlines/section/topic/HEALTH?hl=en-US&gl=US&ceid=US:en"}
-      ]
-    },
-    {
       "id": "aging",
       "title": "Aging & Caregiving",
       "per_feed": 12,
@@ -141,32 +129,10 @@
       "feeds": [
         {"name": "ESPN", "url": "https://news.google.com/rss/search?q=site%3Aespn.com&hl=en-US&gl=US&ceid=US:en"},
         {"name": "CBS Sports", "url": "https://www.cbssports.com/rss/headlines/"},
-        {"name": "Google News", "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en"}
-      ]
-    },
-    {
-      "id": "food",
-      "title": "Food",
-      "feeds": [
-        {"name": "Eater", "url": "https://www.eater.com/rss/index.xml"},
-        {"name": "NPR Food", "url": "https://feeds.npr.org/1053/rss.xml"},
-        {"name": "Google News", "url": "https://news.google.com/rss/search?q=food+OR+recipes+OR+restaurants&hl=en-US&gl=US&ceid=US:en"}
-      ]
-    },
-    {
-      "id": "travel",
-      "title": "Travel",
-      "feeds": [
-        {"name": "The Points Guy", "url": "https://thepointsguy.com/feed/"},
-        {"name": "Google News", "url": "https://news.google.com/rss/search?q=travel+OR+airlines+OR+destinations&hl=en-US&gl=US&ceid=US:en"}
-      ]
-    },
-    {
-      "id": "style",
-      "title": "Style",
-      "feeds": [
-        {"name": "Fashionista", "url": "https://fashionista.com/.rss/excerpt/"},
-        {"name": "Google News", "url": "https://news.google.com/rss/search?q=fashion+OR+style+OR+home+design&hl=en-US&gl=US&ceid=US:en"}
+        {"name": "Google News", "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Sports Illustrated", "url": "https://news.google.com/rss/search?q=site%3Asi.com&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Bleacher Report", "url": "https://news.google.com/rss/search?q=site%3Ableacherreport.com&hl=en-US&gl=US&ceid=US:en"},
+        {"name": "Athlon Sports", "url": "https://news.google.com/rss/search?q=site%3Aathlonsports.com&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
     {
@@ -195,14 +161,6 @@
       ]
     },
     {
-      "id": "nikon",
-      "title": "Nikon Z30",
-      "feeds": [
-        {"name": "Nikon Rumors", "url": "https://nikonrumors.com/feed/"},
-        {"name": "Google News", "url": "https://news.google.com/rss/search?q=Nikon+Z30&hl=en-US&gl=US&ceid=US:en"}
-      ]
-    },
-    {
       "id": "introverts",
       "title": "Introverts",
       "feeds": [
@@ -211,28 +169,12 @@
       ]
     },
     {
-      "id": "ebay",
-      "title": "eBay",
+      "id": "fashion",
+      "title": "Fashion",
       "feeds": [
-        {"name": "Value Added Resource", "url": "https://www.valueaddedresource.net/rss/"},
-        {"name": "Google News", "url": "https://news.google.com/rss/search?q=eBay+sellers+OR+eBay+news&hl=en-US&gl=US&ceid=US:en"}
-      ]
-    },
-    {
-      "id": "hosiery",
-      "title": "Hosiery Trends",
-      "feeds": [
+        {"name": "Fashionista", "url": "https://fashionista.com/.rss/excerpt/"},
         {"name": "Modern Retail", "url": "https://www.modernretail.co/feed/"},
         {"name": "Google News", "url": "https://news.google.com/rss/search?q=tights+OR+pantyhose+OR+hosiery+OR+%22sheer+stockings%22+when%3A30d&hl=en-US&gl=US&ceid=US:en"}
-      ]
-    },
-    {
-      "id": "sportsmedia",
-      "title": "Sports Media",
-      "feeds": [
-        {"name": "Sports Illustrated", "url": "https://news.google.com/rss/search?q=site%3Asi.com&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Bleacher Report", "url": "https://news.google.com/rss/search?q=site%3Ableacherreport.com&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Athlon Sports", "url": "https://news.google.com/rss/search?q=site%3Aathlonsports.com&hl=en-US&gl=US&ceid=US:en"}
       ]
     },
     {
